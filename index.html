@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio | File & Web Server</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+header p {
+    opacity: 0.8;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.08);
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.profile {
+    text-align: center;
+}
+
+.profile img {
+    width: 150px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 3px solid #00eaff;
+}
+
+h2 {
+    border-bottom: 2px solid #00eaff;
+    padding-bottom: 5px;
+}
+
+.image-preview img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #00eaff;
+    color: black;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #00bcd4;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    opacity: 0.7;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌐 My Portfolio</h1>
+    <p>File Server & Web Server Demonstration</p>
+</header>
+
+<div class="container">
+
+    <!-- PROFILE -->
+    <div class="card profile">
+        <img src="https://drive.google.com/uc?export=view&id=1T_0tGb8NEEHVBxOhYr3NnXt6VFqaUxat">
+        <h2>JOSHUA S. LACATAN</h2>
+        <p><strong>Section:</strong> BSIT III-F1</p>
+        <p>
+            I am a student passionate about technology and web development/designing. 
+            This project demonstrates how web servers and file servers work together.
+        </p>
+    </div>
+
+    <!-- IMAGE FROM FILE SERVER -->
+   <div class="card image-preview"> <h2>📷 Image from File Server</h2> <p>This image is hosted on a file server and displayed here.</p> <img src="https://drive.google.com/uc?export=view&id=1kpSblLAuouRW7iTyPBCvTp0AknMuxHXG"> </div>
+
+    <!-- FILE LINK -->
+    <div class="card">
+        <h2>📁 Access File</h2>
+        <p>Click below to open the file stored in the file server.</p>
+        <a href="https://drive.google.com/file/d/10D-7DfLt3NL5IwQzfsSFEEWMogHMieEh/view?usp=sharing" target="_blank" class="button">Open File</a>
+    </div>
+
+    <!-- EXPLANATION -->
+    <div class="card">
+        <h2>📘 How It Works</h2>
+        <p>
+            This website is hosted on GitHub Pages, which acts as the web server. 
+            The images and files are stored in Google Drive, which acts as the file server. 
+            The web server retrieves and displays content from the file server.
+        </p>
+    </div>
+
+</div>
+
+<div class="footer">
+    <p>© 2026 | YOUR NAME</p>
+</div>
+
+</body>
+</html>
